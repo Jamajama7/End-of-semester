@@ -1,15 +1,17 @@
-# [Church Name] - Church Website
+# Mayuge SDA Church District - Church Website
 
-Official website for [Church Name], [Location].
+Official website for Mayuge SDA Church District.
 
 ## Live Site
-- GitHub Pages: PASTE-YOUR-GITHUB-PAGES-LINK-HERE
-- Netlify: PASTE-YOUR-NETLIFY-LINK-HERE
-- GitHub Repo: PASTE-YOUR-REPO-LINK-HERE
+- GitHub Pages: https://jamajama7.github.io/End-of-semester/
+- GitHub Repo: https://github.com/Jamajama7/End-of-semester
+
+## About the Project
+This website was built as an end-of-semester project to present Mayuge SDA Church District online and make information about services, ministries, and events easy to find.
 
 ## What the site has
 - Home / Welcome
-- About Us / Our Beliefs / Our History
+- About Us - Our Beliefs, Our History, Mayuge SDA Church District
 - Service Times
 - Ministries / Departments
 - Sermons / Media
@@ -22,10 +24,11 @@ Official website for [Church Name], [Location].
 - JavaScript
 
 ## How to run it locally
-1. Download / clone the repo
+1. Download or clone the repo
 2. Open `index.html` in your browser
 
 ## Author
-- Name: YOUR NAME
-- Reg No: YOUR REG NO
-- GitHub Username: YOUR GITHUB USERNAME
+- Name: [YOUR NAME]
+- Reg No: [YOUR REG NO]
+- GitHub Username: Jamajama7
+- Repo: End-of-semester
