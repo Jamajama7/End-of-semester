@@ -28,7 +28,7 @@ This website was built as an end-of-semester project to present Mayuge SDA Churc
 2. Open `index.html` in your browser
 
 ## Author
-- Name: [YOUR NAME]
-- Reg No: [YOUR REG NO]
+- Name: AJAMAJAMA M MOSES
+- Reg No: 26/BSE/BU/R/0016
 - GitHub Username: Jamajama7
 - Repo: End-of-semester
